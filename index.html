@@ -68,10 +68,95 @@ header{height:72px}nav{display:none}.hero,.grid{grid-template-columns:1fr;gap:38
 }
 @media(max-width:560px){h1 br{display:block}h1 i{display:none}h1{font-size:24vw}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+body{overflow-x:clip}
+#progress{position:fixed;top:0;left:0;width:100%;height:4px;transform-origin:left;background:var(--orange);z-index:10;transform:scaleX(0)}
+figure:before,.scene:before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(#87878277 1px,transparent 1.2px) center/18px 18px;mask-image:radial-gradient(ellipse,#000 40%,transparent 73%)}
+figure{isolation:isolate}
+.hero{overflow:clip}
+#pause{position:relative;z-index:3}
+section.chapter,section#contact{display:grid;align-items:center;grid-template-columns:1fr 1fr;gap:5%;padding:clamp(75px,8vw,145px) 0;min-height:94svh;position:relative;border:none;isolation:isolate}
+.night{color:#faf8f2;background:#151516;box-shadow:0 0 0 100vmax #151516;clip-path:inset(0 -100vmax)}
+.night p{color:#bfbdba}
+.info{min-width:0}
+.info h3{font-size:clamp(24px,2.1vw,36px)}
+#copy{min-height:7.8em;font-size:17px}
+.lang{margin-top:22px;font-size:16px}
+summary{grid-template-columns:1fr auto;padding:19px 0;gap:6px}
+summary span,summary b{grid-column:1}
+summary:after{grid-column:2;grid-row:1/4}
+summary span:last-of-type{color:#625f58}
+details p{margin:0 0 20px;padding:0;font-size:16px}
+#contact a{display:block;width:max-content;max-width:100%;font-size:clamp(19px,2.9vw,50px);margin:30px 0}
+#contact .btn{font-size:14px}
+.scene{display:grid;place-items:center;position:relative;isolation:isolate;width:100%;aspect-ratio:1;perspective:1250px;container-type:inline-size;touch-action:pan-y}
+.scene:after{content:'';position:absolute;bottom:11%;width:68%;height:11%;border-radius:50%;background:#0004;filter:blur(17px);z-index:-1}
+.night .scene:after{background:#000b}
+.caption{position:absolute;bottom:0;font:12px monospace;letter-spacing:.04em}
+.world,.pass,.module{position:absolute;transform-style:preserve-3d}
+.world{will-change:transform}
+.research{width:65%;height:49%;font: bold 2cqw monospace;text-align:left}
+.sheet{position:absolute;inset:0;border-radius:4cqw;padding:5cqw;box-shadow:inset 0 0 0 .2cqw #fffc,0 .45cqw 0 #999,0 .9cqw 0 #505050,0 4cqw 7cqw #0006;transition:translate .65s,filter .6s}
+.sheet b{letter-spacing:.18em}
+.board{background:linear-gradient(120deg,#505055,#151515);border:.3cqw solid #888}
+.wave{display:block;height:65%;margin-top:4cqw;background:repeating-linear-gradient(90deg,#ff702e 0 1cqw,transparent 1cqw 2cqw);clip-path:polygon(0 45%,10% 31%,17% 40%,25% 3%,38% 37%,48% 19%,53% 35%,63% 8%,77% 32%,88% 20%,100% 43%,100% 57%,88% 80%,77% 68%,63% 92%,53% 65%,48% 81%,38% 63%,25% 97%,17% 60%,10% 69%,0 55%)}
+.glass{background:linear-gradient(135deg,#fff,#c5c4c0ed);color:#191919}
+.lines{display:block;margin-top:4cqw;height:23cqw;background:repeating-linear-gradient(#272728 0 1.5cqw,transparent 1.5cqw 4cqw);clip-path:polygon(0 0,90% 0,90% 15%,100% 15%,100% 29%,75% 29%,75% 50%,94% 50%,94% 66%,81% 66%,81% 82%,43% 82%,43% 100%,0 100%)}
+.query{background:linear-gradient(130deg,#ff9058,#ff510f 54%,#dd3400);box-shadow:inset 0 0 0 .25cqw #ffb08d,0 .5cqw #f14100,0 1cqw #9e2900,0 4cqw 8cqw #48190066}
+.query strong{display:block;font:700 10cqw Arial;letter-spacing:-.07em;margin:4cqw 0}
+.search{display:block;padding:2.6cqw;border:1px solid #fffa;border-radius:9cqw;background:#ffffff22}
+.sheet.active{translate:0 10cqw;filter:brightness(1.09)}
+.tower{width:64cqw;height:43cqw}
+.module{inset:0;transition:translate .55s cubic-bezier(.2,.9,.3,1)}
+.module.active{translate:0 9cqw}
+.module span{position:absolute;display:block}
+.roof{inset:0;background:linear-gradient(130deg,#656568,#29292c);border:.35cqw solid #777;border-radius:1cqw;box-shadow:inset 0 0 4cqw #0004}
+.roof:before,.roof:after{content:'';position:absolute;inset:12% 56% 12% 8%;background:repeating-linear-gradient(90deg,#161618 0 .68cqw,#545457 .7cqw 1.3cqw);border-radius:1.4cqw}
+.roof:after{inset:12% 8% 12% 56%}
+.rack{left:0;top:100%;width:100%;height:12cqw;transform-origin:top;transform:rotateX(-90deg);background:linear-gradient(#333337,#161617);border:.24cqw solid #111;color:white;font:bold 3cqw/12cqw monospace;text-align:left;padding-left:4cqw;box-shadow:inset 0 .3cqw #fff3}
+.rack:after{content:'';position:absolute;right:4cqw;top:5cqw;background:#ffe6bd;width:1.5cqw;height:1.5cqw;border-radius:50%;box-shadow:0 0 2cqw orange,-3cqw 0 #fff7,-6cqw 0 #fff3}
+.active .rack{background:linear-gradient(#ff793c,#ef4106);border-color:#a82d00}
+.side{left:100%;width:12cqw;height:100%;transform-origin:left;transform:rotateY(90deg);background:linear-gradient(90deg,#171718,#090909);border:1px solid #444}
+.identity,.pass{width:50cqw;height:69cqw}
+.pass{inset:0;transition:transform .9s cubic-bezier(.25,.75,.25,1)}
+[aria-pressed=true] .pass{transform:rotateY(180deg)}
+.face{position:absolute;inset:0;backface-visibility:hidden;border-radius:4cqw;border:.35cqw solid #fff9;background:linear-gradient(125deg,#fff,#cccac3 65%,#fff);color:#161616;font:bold 2.4cqw/1.5 monospace;text-align:left;padding:5cqw;box-shadow:0 .5cqw #888,.35cqw 1cqw #777,0 3cqw 8cqw #0006;overflow:hidden}
+.slot{display:block;width:11cqw;height:1.7cqw;background:#171717;margin:-2cqw auto 0;border-radius:2cqw;box-shadow:0 .35cqw #fff,inset 0 .6cqw #000}
+.face b,.letter b{font:bold 5cqw Arial;letter-spacing:-.1em}
+.face strong,.letter strong{display:block;font:bold 6.4cqw/1.3 Arial;letter-spacing:-.07em}
+.portrait{display:block;height:28cqw;margin:1.5cqw 0;background:repeating-radial-gradient(ellipse at 67% 95%,#222 0 1cqw,transparent 1.1cqw 2cqw),#ff531c;border-radius:1.5cqw}
+.barcode{position:absolute;bottom:4cqw;left:5cqw;width:39cqw;height:5cqw;background:repeating-linear-gradient(90deg,currentColor 0 .4cqw,transparent .4cqw .7cqw,currentColor .7cqw 1cqw,transparent 1cqw 1.4cqw,currentColor 1.4cqw 2.3cqw,transparent 2.3cqw 3cqw)}
+.back{transform:rotateY(180deg);background:linear-gradient(130deg,#ff9555,#ff4a0a);line-height:2.2;font-size:3cqw}
+.back strong{margin:6cqw 0 3cqw}
+.mail{width:65cqw;height:42cqw;background:#b9390b;border-radius:2cqw;box-shadow:0 1cqw #a82a00,0 4cqw 7cqw #6e260b44;top:38%}
+.lid,.letter,.pocket,.seal{position:absolute;display:block}
+.lid{inset:0;background:linear-gradient(#ff652d,#b32d00);transform-origin:top;clip-path:polygon(0 0,100% 0,50% 68%);transition:transform .6s}
+.letter{inset:1cqw 4cqw;background:linear-gradient(120deg,#fff,#e2dfd8);border-radius:1.4cqw;padding:3cqw 5cqw;text-align:left;transition:transform .55s;overflow:hidden}
+.letter strong{font-size:9cqw}
+.letter .lines{margin-top:2cqw}
+.pocket{inset:0;transform:translateZ(3cqw);background:conic-gradient(from 0deg at 50% 55%,transparent 0deg 54deg,#fa4810 55deg 120deg,#ff7238 121deg 238deg,#ea3900 239deg 305deg,transparent 306deg);border-radius:2cqw}
+.seal{left:41%;top:43%;width:12cqw;background:#191919;color:white;border-radius:50%;font:6cqw/12cqw Arial;transform:translateZ(4cqw);box-shadow:0 .6cqw #000,0 1.6cqw 3cqw #0005}
+.mail.open .lid{transform:rotateX(179deg);transition-delay:0s}
+.mail.open .letter{transform:translate3d(0,-18cqw,1cqw);transition-delay:.22s}
+.mail:not(.open) .lid{transform:translateZ(3.4cqw);transition-delay:.25s}
+.motion .info>*{opacity:0;transform:translateY(34px);transition:opacity .65s,transform .75s cubic-bezier(.2,.85,.25,1);transition-delay:var(--delay)}
+.motion .seen .info>*{opacity:1;transform:none}
+.motion .hero>div>*{animation:enter .8s backwards;animation-delay:var(--delay)}
+@keyframes enter{from{opacity:0;transform:translateY(35px)}}
+body:not(.motion) *{transition:none!important}
+@media(max-width:800px){
+section.chapter,section#contact{grid-template-columns:100%;gap:25px;min-height:0;padding:65px 0}
+.scene{max-width:480px;margin:auto;grid-row:2}
+#copy{min-height:7.5em}
+.info h2 br{display:none}
+.info h2 br+span:before{content:' '}
+#contact a{font-size:5.6vw}
+}
+.research{left:17.5%;top:25.5%}.tower{left:18%;top:28.5%}.identity{left:25%;top:15.5%}.mail{left:17.5%}.scene{padding:0}.caption{left:0;width:100%}
 </style>
 </head>
 <body id="top">
-<div class="wrap">
+<div id="progress"></div><div class="wrap">
 <header><a href="#top" class="logo" aria-label="Hafsa Tahir home">HT<em>.</em></a>
 <nav><a href="#work">Work</a><a href="#experience">Experience</a><a href="#about">About</a></nav>
 <a class="btn" href="#contact">Get in touch <span>↗</span></a></header>
@@ -88,21 +173,35 @@ header{height:72px}nav{display:none}.hero,.grid{grid-template-columns:1fr;gap:38
 </figure>
 </section>
 <div class="bar mono"><span>◎ Lahore, Pakistan &nbsp; <time></time></span><a href="#work">Scroll to explore ↓</a><button id="pause">Ⅱ Pause motion</button></div>
-<section id="work" class="grid">
-<div><small>Featured work</small><h2>CrewLab<em>.</em></h2>
-<p>Construction teams need a way to find workforce wellbeing research without reading every paper. CrewLab is a platform concept that brings research discovery and AI assistance into one place.</p></div>
-<div class="panel"><div class="mono"><em>●</em> &nbsp; Example research workflow</div>
-<div aria-live="polite"><h3 id="stage">Ask a question</h3><p id="copy">A site manager asks, “What does the research say about fatigue during long shifts?”</p></div>
-<div class="steps"><button aria-pressed="true" aria-label="Question">01</button><button aria-label="Retrieve research">02</button><button aria-label="Generate answer">03</button></div></div>
+<section id="work" class="chapter night">
+<div class="info"><small>01 / Featured project</small><h2>CrewLab<em>.</em></h2>
+<p>A research platform concept for construction teams exploring workforce wellbeing. Follow a question from the job site to the evidence behind an answer.</p>
+<div class="steps"><button aria-pressed="true" aria-label="Question">01</button><button aria-label="Retrieve research">02</button><button aria-label="Generate answer">03</button></div>
+<div aria-live="polite"><h3 id="stage">Ask a question</h3><p id="copy">A site manager asks, “What does the research say about fatigue during long shifts?”</p></div></div>
+<button class="scene" aria-label="Next research step">
+<span class="world research">
+<span class="sheet board"><b>03 / SYNTHESIS</b><span class="wave"></span></span>
+<span class="sheet glass"><b>02 / RETRIEVAL</b><span class="lines"></span></span>
+<span class="sheet query"><b>01 / INPUT</b><strong>Fatigue<span>?</span></strong><span class="search">⌕ &nbsp; Long shifts</span></span>
+</span><span class="caption">↻ &nbsp; Tap to cycle layers</span></button>
 </section>
-<section id="experience"><small>Career</small><h2>Experience<em>.</em></h2>
+<section id="experience" class="chapter">
+<button class="scene" aria-label="Next career role"><span class="world tower"></span><span class="caption">↻ &nbsp; Tap to change role</span></button>
+<div class="info"><small>02 / Career</small><h2>Experience<em>.</em></h2>
 <details open><summary><span class="mono">2024 — Present</span><b>DevBox</b><span>AI Engineer</span></summary><p>I connect language models to knowledge sources and build agents that call tools across multiple steps. My work spans Python applications, Azure AI integrations and prompt design.</p></details>
 <details><summary><span class="mono">2023 — 2024</span><b>QA Solution BPO</b><span>Junior AI Engineer</span></summary><p>I built document processing and question-answering workflows, integrated model APIs and tested generated responses to find reliability issues.</p></details>
 <details><summary><span class="mono">2022 — 2023</span><b>BrainBox</b><span>Python Developer · AI Applications</span></summary><p>I wrote Python automation scripts, connected external services and built components for handling documents and retrieving information.</p></details>
-</section>
-<section class="grid" id="about"><div><small>About me</small><h2>Behind the code<em>.</em></h2><p>I’m an AI engineer based in Lahore. I’m interested in how an application decides which information to retrieve, what to pass to a model and when to call a tool.</p></div>
-<div><h3>BS Software Engineering</h3><p>Punjab University College of Information Technology (PUCIT), University of the Punjab</p><h3>Languages</h3><p>Urdu · Native &nbsp; / &nbsp; English · Professional</p></div></section>
-<div id="contact"><small>Contact</small><h2>Let’s talk<em>.</em></h2><a href="mailto:hafsatahir6969@gmail.com">hafsatahir6969@gmail.com ↗</a></div>
+</div></section>
+<section class="chapter night" id="about"><div class="info"><small>03 / About me</small><h2>Behind <br>the code<em>.</em></h2><p>I’m an AI engineer based in Lahore. I’m interested in how an application decides which information to retrieve, what to pass to a model and when to call a tool.</p>
+<h3>BS Software Engineering</h3><p>Punjab University College of Information Technology (PUCIT), University of the Punjab</p>
+<p class="lang">Urdu · Native &nbsp; / &nbsp; English · Professional</p></div>
+<button class="scene" aria-label="Flip profile card" aria-pressed="false">
+<span class="world identity"><span class="pass">
+<span class="face front"><span class="slot"></span><b>HT.</b><span class="portrait"></span><strong>Hafsa Tahir</strong>AI ENGINEER<span class="barcode"></span></span>
+<span class="face back"><span class="slot"></span><b>HT.</b><strong>Toolkit</strong>PYTHON / AZURE AI<br>LLMs / RAG / AGENTS<br>REST APIs / GIT<br>JAVASCRIPT / PHP<span class="barcode"></span></span>
+</span></span><span class="caption">↻ &nbsp; Flip my card</span></button></section>
+<section id="contact" class="chapter"><div class="info"><small>04 / Contact</small><h2>Let’s talk<em>.</em></h2><p>Have a project or a role in mind? Send me an email.</p><a href="mailto:hafsatahir6969@gmail.com">hafsatahir6969@gmail.com ↗</a><button class="btn" id="copyEmail" aria-live="polite">Copy email</button></div>
+<button class="scene" aria-label="Open or close envelope"><span class="world mail"><span class="lid"></span><span class="letter"><b>HT<em>.</em></b><strong>Hello!</strong><span class="lines"></span></span><span class="pocket"></span><span class="seal">↗</span></span><span class="caption">↻ &nbsp; Tap the envelope</span></button></section>
 </main>
 <footer class="mono">© Hafsa Tahir <a href="#top">Back to top ↑</a></footer>
 </div>
@@ -220,6 +319,83 @@ function frame(t){
  dirty=change
 }
 draw();requestAnimationFrame(frame)
+
+const chapters=all('.chapter'),scenes=all('.scene'),sheets=all('.sheet').reverse()
+$('.tower').innerHTML=['DevBox','QA Solution BPO','BrainBox'].map((name,i)=>'<span class="module"><span class="roof"></span><span class="rack">'+name+'</span><span class="side"></span></span>').join('')
+const modules=all('.module'),roles=all('details')
+let project=0,job=0,manual=false
+function focusLayer(i){
+ project=i
+ sheets.forEach((s,j)=>s.classList.toggle('active',i===j))
+}
+focusLayer(0)
+all('.steps button').forEach((b,i)=>b.addEventListener('click',()=>focusLayer(i)))
+scenes[0].onclick=()=>all('.steps button')[(project+1)%3].click()
+function role(i){
+ job=i
+ roles.forEach((d,j)=>{d.open=j===i;modules[j].classList.toggle('active',i===j)})
+}
+role(0)
+roles.forEach((d,i)=>d.querySelector('summary').onclick=e=>{e.preventDefault();role(i)})
+scenes[1].onclick=()=>role((job+1)%3)
+scenes[2].onclick=()=>scenes[2].setAttribute('aria-pressed',scenes[2].getAttribute('aria-pressed')!=='true')
+scenes[3].onclick=()=>{manual=true;$('.mail').classList.toggle('open')}
+$('#copyEmail').onclick=async function(){
+ try{await navigator.clipboard.writeText($('#contact a').href.slice(7));this.textContent='Email copied ✓'}
+ catch{const range=document.createRange();range.selectNodeContents($('#contact a'));const selection=getSelection();selection.removeAllRanges();selection.addRange(range);this.textContent='Select and copy the email'}
+ setTimeout(()=>this.textContent='Copy email',2400)
+}
+all('.info,.hero>div').forEach(el=>Array.from(el.children).forEach((child,i)=>child.style.setProperty('--delay',i*70+'ms')))
+const views=scenes.map(el=>{
+ const v={el,world:el.querySelector('.world'),x:0,y:0,a:0,b:0}
+ el.onpointermove=e=>{
+  const r=el.getBoundingClientRect()
+  v.x=(e.clientX-r.left)/r.width-.5;v.y=(e.clientY-r.top)/r.height-.5
+ }
+ el.onpointerleave=()=>{v.x=v.y=0}
+ return v
+})
+const clamp=n=>Math.max(0,Math.min(1,n)),hero=$('.hero'),fig=$('figure'),progress=$('#progress')
+let tick=-100
+function animate(t){
+ requestAnimationFrame(animate)
+ if(t-tick<30)return
+ tick=t
+ progress.style.transform='scaleX('+scrollY/Math.max(1,document.documentElement.scrollHeight-innerHeight)+')'
+ const h=hero.getBoundingClientRect(),f=paused?0:clamp(-h.top/h.height)
+ fig.style.transform='translateY('+f*45+'px) rotate('+f*9+'deg) scale('+(1-f*.15)+')'
+ views.forEach(({el,world,x,y},i)=>{
+  const r=el.getBoundingClientRect(),v=views[i]
+  if(r.top<innerHeight*.93||chapters[i].getBoundingClientRect().top<innerHeight*.84)chapters[i].classList.add('seen')
+  if((r.bottom<0||r.top>innerHeight)&&!paused)return
+  v.a+=(x-v.a)*.12;v.b+=(y-v.b)*.12
+  const p=paused ? .5 :clamp((innerHeight-r.top)/(innerHeight+r.height)),u=p-.5
+  const wave=paused?0:Math.sin(t*.0015+i)
+  const yaw=paused?0:v.a*28,pitch=paused?0:-v.b*22
+  const enter=paused?1:clamp(p*2.6)
+  const base='translateY('+(wave*6+(1-enter)*48)+'px) scale('+(.76+.24*enter)+') '
+  const rotate=(a,b,c)=>'rotateX('+(a+pitch)+'deg) rotateY('+(b+yaw)+'deg) rotateZ('+c+'deg)'
+  if(i===0){
+   world.style.transform=base+rotate(54+u*22,0,-27+u*52)
+   sheets.forEach((s,j)=>s.style.transform='translateZ('+((1-j)*(5+19*enter)+wave*(1-j))+ 'cqw)')
+  }
+  if(i===1){
+   world.style.transform=base+rotate(58+u*20,0,26+u*32)
+   modules.forEach((m,j)=>m.style.transform='translateZ('+(6+(1-j)*(12+enter*6)+wave*(1-j))+'cqw)')
+  }
+  if(i===2)world.style.transform=base+rotate(5+wave*3,-13+u*95,9-u*32)
+  if(i===3){
+   world.style.transform=base+rotate(8+u*25,-12+u*45,-7+u*20)
+   if(!manual)world.classList.toggle('open',p>.29)
+  }
+ })
+}
+function motion(){
+ document.body.classList.toggle('motion',!paused)
+ document.documentElement.style.scrollBehavior=paused?'auto':'smooth'
+}
+$('#pause').addEventListener('click',motion)
+motion();requestAnimationFrame(animate)
 </script>
 </body>
 </html>
