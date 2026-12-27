@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hafsa Tahir — AI Engineer</title>
+<meta name="description" content="AI engineer in Lahore building document retrieval systems, LLM applications and tool-using agents in Python. Explore Hafsa Tahir’s work on CrewLab.">
+<style>
+*{box-sizing:border-box}
+:root{--ink:#1c1c1b;--orange:#ff531c;--line:#cccac3;--paper:#f6f5f0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px Arial,Helvetica,sans-serif}
+a,button{color:inherit;font:inherit;text-decoration:none;cursor:pointer}
+button{border:none;padding:0;background:none}
+:focus-visible{outline:3px solid #2870e2;outline-offset:5px}
+.wrap{width:88%;max-width:1380px;margin:auto}
+header,nav,.row,.btn,.bar,.keys,footer{display:flex;align-items:center}
+header,.bar,footer{justify-content:space-between}
+header{height:90px;border-bottom:1px solid var(--line)}
+.logo{font-size:32px;font-weight:1000;letter-spacing:-3px}
+em{color:var(--orange);font-style:normal}
+nav,.row{gap:32px}
+nav a,.btn,.row a,.keys button{font-size:14px;font-weight:600}
+nav a:hover,.row a:not(.btn):hover,.keys button:hover,footer a:hover{color:#c83c0a}
+.btn{gap:20px;border:1px solid;border-radius:60px;padding:13px 22px;transition:.25s}
+.btn span,.row span{font-size:20px;font-weight:400}
+.dark,.btn:hover{background:var(--ink);color:white;border-color:var(--ink)}
+.dark:hover{background:#c43b08;border-color:#c43b08}
+.hero{display:grid;grid-template-columns:44% 56%;align-items:center;min-height:calc(100svh - 163px);padding:50px 0}
+small,.mono{font:12px/1.5 'Courier New',monospace;letter-spacing:1px;text-transform:uppercase}
+small{display:flex;align-items:center;gap:12px;font-weight:bold}
+small:before{content:'';width:9px;height:9px;background:var(--orange);border-radius:50%}
+h1,h2,h3,p{margin:0}
+h1{font-size:clamp(90px,10.7vw,168px);letter-spacing:-.087em;line-height:.84;margin:28px 0 26px -.055em}
+p{font-size:clamp(17px,1.42vw,22px);line-height:1.55;letter-spacing:-.022em;color:#51514c;max-width:38em}
+.hero p{max-width:23em}
+.row{margin-top:32px}
+.row a:not(.btn){display:flex;gap:9px;align-items:center}
+figure{margin:0;padding-bottom:44px;position:relative;min-width:0}
+canvas{display:block;width:100%;cursor:pointer;touch-action:pan-y}
+figcaption{position:absolute;text-align:center;bottom:0;width:100%;min-height:42px}
+.keys{justify-content:center;gap:15px}
+.keys button{padding:7px 3px;border-bottom:2px solid transparent;font:12px monospace}
+.keys [aria-pressed=true]{border-color:var(--orange)}
+#hint{font:12px/1.5 monospace;color:#55534d;margin-top:8px;letter-spacing:0}
+.bar{border-block:1px solid var(--line);height:73px}
+.bar button{font:inherit;letter-spacing:inherit;text-transform:inherit}
+section:not(.hero),#contact{padding:clamp(65px,8vw,140px) 0;border-bottom:1px solid var(--line)}
+h2{font-size:clamp(52px,6.5vw,106px);letter-spacing:-.075em;line-height:1;margin:25px 0}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:7%;align-items:center}
+.panel{background:#20201f;color:white;border-radius:24px;padding:clamp(24px,4vw,66px)}
+.panel p{color:#d3d2cc;font-size:17px;min-height:6.3em}
+h3{font-size:clamp(26px,2.6vw,42px);letter-spacing:-.05em;margin:26px 0 15px}
+.steps{display:flex;gap:12px;margin-top:24px}
+.steps button{border:1px solid #888;border-radius:50%;width:46px;height:46px}
+.steps button[aria-pressed=true]{background:var(--orange);color:#151515;border-color:transparent}
+details{border-top:1px solid var(--line)}
+summary{cursor:pointer;list-style:none;padding:27px 0;display:grid;align-items:center;grid-template-columns:22% 31% 1fr auto;gap:10px}
+summary::-webkit-details-marker{display:none}
+summary b{font-size:clamp(22px,2vw,34px);letter-spacing:-.05em}
+summary:after{content:'+';font-size:27px}
+[open] summary:after{content:'−';color:#c43b08}
+details p{margin:0 0 30px 22%;padding-left:10px}
+#contact a{font-size:clamp(19px,4vw,64px);letter-spacing:-.05em;border-bottom:2px solid var(--orange)}
+footer{padding:32px 0}
+@media(max-width:800px){
+header{height:72px}nav{display:none}.hero,.grid{grid-template-columns:1fr;gap:38px}.hero{padding:45px 0 36px}h1{font-size:clamp(80px,17vw,125px);margin:22px 0}h1 br{display:none}h1 i{display:none} .btn{padding:10px 16px;gap:12px}.row{gap:22px;margin-top:24px}figure{max-width:510px;width:100%;margin:-26px auto 0;padding-bottom:54px}.bar,.mono{font-size:10px;letter-spacing:.4px}summary{grid-template-columns:1fr auto}summary .mono,summary span:last-of-type{grid-column:1}summary:after{grid-column:2;grid-row:1/4}details p{margin-left:0;padding:0}.bar a{display:none}
+}
+@media(max-width:560px){h1 br{display:block}h1 i{display:none}h1{font-size:24vw}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body id="top">
+<div class="wrap">
+<header><a href="#top" class="logo" aria-label="Hafsa Tahir home">HT<em>.</em></a>
+<nav><a href="#work">Work</a><a href="#experience">Experience</a><a href="#about">About</a></nav>
+<a class="btn" href="#contact">Get in touch <span>↗</span></a></header>
+<main>
+<section class="hero">
+<div><small>AI Engineer</small>
+<h1>Hafsa<br><i></i> Tahir<em>.</em></h1>
+<p>I build AI systems that find answers in documents and use tools to get work done.</p>
+<div class="row"><a class="btn dark" href="#work">View my work <span>↓</span></a><a href="https://github.com/hafsatahir9898-alttt">GitHub <span>↗</span></a></div></div>
+<figure>
+<canvas width="1200" height="1020" aria-label="Interactive 3D keypad. Use the four buttons below to explore skills."></canvas>
+<figcaption><div class="keys"><button>LLMs</button><button>Python</button><button>RAG</button><button>Agents</button></div>
+<div id="hint" aria-live="polite">Press a key to explore my skills</div></figcaption>
+</figure>
+</section>
+<div class="bar mono"><span>◎ Lahore, Pakistan &nbsp; <time></time></span><a href="#work">Scroll to explore ↓</a><button id="pause">Ⅱ Pause motion</button></div>
+<section id="work" class="grid">
+<div><small>Featured work</small><h2>CrewLab<em>.</em></h2>
+<p>Construction teams need a way to find workforce wellbeing research without reading every paper. CrewLab is a platform concept that brings research discovery and AI assistance into one place.</p></div>
+<div class="panel"><div class="mono"><em>●</em> &nbsp; Example research workflow</div>
+<div aria-live="polite"><h3 id="stage">Ask a question</h3><p id="copy">A site manager asks, “What does the research say about fatigue during long shifts?”</p></div>
+<div class="steps"><button aria-pressed="true" aria-label="Question">01</button><button aria-label="Retrieve research">02</button><button aria-label="Generate answer">03</button></div></div>
+</section>
+<section id="experience"><small>Career</small><h2>Experience<em>.</em></h2>
+<details open><summary><span class="mono">2024 — Present</span><b>DevBox</b><span>AI Engineer</span></summary><p>I connect language models to knowledge sources and build agents that call tools across multiple steps. My work spans Python applications, Azure AI integrations and prompt design.</p></details>
+<details><summary><span class="mono">2023 — 2024</span><b>QA Solution BPO</b><span>Junior AI Engineer</span></summary><p>I built document processing and question-answering workflows, integrated model APIs and tested generated responses to find reliability issues.</p></details>
+<details><summary><span class="mono">2022 — 2023</span><b>BrainBox</b><span>Python Developer · AI Applications</span></summary><p>I wrote Python automation scripts, connected external services and built components for handling documents and retrieving information.</p></details>
+</section>
+<section class="grid" id="about"><div><small>About me</small><h2>Behind the code<em>.</em></h2><p>I’m an AI engineer based in Lahore. I’m interested in how an application decides which information to retrieve, what to pass to a model and when to call a tool.</p></div>
+<div><h3>BS Software Engineering</h3><p>Punjab University College of Information Technology (PUCIT), University of the Punjab</p><h3>Languages</h3><p>Urdu · Native &nbsp; / &nbsp; English · Professional</p></div></section>
+<div id="contact"><small>Contact</small><h2>Let’s talk<em>.</em></h2><a href="mailto:hafsatahir6969@gmail.com">hafsatahir6969@gmail.com ↗</a></div>
+</main>
+<footer class="mono">© Hafsa Tahir <a href="#top">Back to top ↑</a></footer>
+</div>
+<script>
+const $=s=>document.querySelector(s), all=s=>[...document.querySelectorAll(s)]
+function clock(){$('time').textContent=new Date().toLocaleTimeString('en-GB',{timeZone:'Asia/Karachi',hour:'2-digit',minute:'2-digit'})}
+clock();setInterval(clock,15000)
+const steps=[[$('#stage').textContent,$('#copy').textContent],['Find relevant passages','The retrieval step looks for passages about shift length, fatigue and construction work. It passes the closest matches to the language model.'],['Summarize the evidence','The model uses the retrieved text to draft an answer. The manager can use the original research to check the findings before making a decision.']]
+all('.steps button').forEach((b,i)=>b.onclick=()=>{
+ all('.steps button').forEach(x=>x.setAttribute('aria-pressed',x===b))
+ $('#stage').textContent=steps[i][0];$('#copy').textContent=steps[i][1]
+})
+// Orthographic projection. Sweep rounded profiles along the vertical axis.
+const canvas=$('canvas'),ctx=canvas.getContext('2d'),keys=all('.keys button')
+const skills=['I design prompts and manage model context.','I build Python apps and API integrations.','I retrieve documents to ground model answers.','I build agents that call tools in sequence.']
+let paused=matchMedia('(prefers-reduced-motion: reduce)').matches,phase=0,last=0,turn=0,lean=0,target=0,tilt=0,hover=-1,selected=-1,down=-1,awake=true
+const lift=[0,0,0,0],hit=[]
+function choose(i){
+ selected=i;down=i;lift[i]=-16
+ keys.forEach((b,j)=>b.setAttribute('aria-pressed',i===j))
+ $('#hint').textContent=skills[i]
+ setTimeout(()=>{if(down===i)down=-1},180)
+}
+keys.forEach((b,i)=>{b.onclick=()=>choose(i);b.onmouseenter=()=>hover=i;b.onmouseleave=()=>hover=-1})
+function pointer(e){
+ const r=canvas.getBoundingClientRect(),x=(e.clientX-r.left)*600/r.width,y=(e.clientY-r.top)*510/r.height
+ target=(x-300)/1350;tilt=(y-255)/1800
+ hover=hit.findIndex(path=>ctx.isPointInPath(path,x*2,y*2))
+ canvas.style.cursor=hover<0?'default':'pointer'
+}
+canvas.onpointermove=pointer
+canvas.onpointerleave=()=>{target=tilt=0;hover=-1}
+canvas.onclick=e=>{pointer(e);if(hover>=0)choose(hover);if(e.pointerType==='touch')canvas.onpointerleave()}
+function toggle(){ $('#pause').textContent=paused?'▷ Play motion':'Ⅱ Pause motion' }
+$('#pause').onclick=()=>{paused=!paused;toggle()};toggle()
+new IntersectionObserver(([entry])=>awake=entry.isIntersecting).observe(canvas)
+function gradient(x,y,u,v,colors){
+ const g=ctx.createLinearGradient(x,y,u,v)
+ colors.forEach((c,i)=>g.addColorStop(i/(colors.length-1),c))
+ return g
+}
+function square(w,r){
+ const path=new Path2D();path.roundRect(-w/2,-w/2,w,w,r);return path
+}
+const colors=[
+ ['#b32e00','#fa4509','#bb2900','#8c1c00','#e63a00','#ff783c','#ff4708','#fff7e9'],
+ ['#161617','#474749','#232326','#101011','#242426','#515155','#262629','#fff'],
+ ['#928e83','#c6c1b6','#a9a598','#767369','#b4afa3','#fffef7','#dbd8cf','#282723'],
+ ['#111112','#323235','#1d1d1e','#0b0b0c','#232326','#414144','#18181a','#fff']
+]
+function symbol(i,color){
+ ctx.strokeStyle=ctx.fillStyle=color;ctx.lineWidth=6;ctx.lineJoin=ctx.lineCap='round'
+ if(i===0){
+  for(const [x,y,r] of [[-6,3,34],[23,-24,11],[26,23,6]]){
+   ctx.beginPath();ctx.moveTo(x,y-r)
+   for(const [a,b] of [[1,0],[0,1],[-1,0],[0,-1]])ctx.quadraticCurveTo(x,y,x+a*r,y+b*r)
+   ctx.fill()
+  }
+ }else if(i===1)ctx.stroke(new Path2D('M-18 -16L-34 0L-18 16 M18 -16L34 0L18 16 M9 -27L-9 27'))
+ else if(i===2)ctx.stroke(new Path2D('M0 -29L34 -12L0 5L-34 -12Z M-32 1L0 17L32 1 M-32 14L0 30L32 14'))
+ else{
+  ctx.stroke(new Path2D('M0 -16V0L-23 15 M0 0L23 15'))
+  for(const [x,y] of [[0,-23],[-24,16],[24,16]]){ctx.beginPath();ctx.arc(x,y,9,0,7);ctx.fill()}
+ }
+}
+function draw(){
+ ctx.resetTransform();ctx.clearRect(0,0,1200,1020);ctx.scale(2,2)
+ const angle=.57+turn+.048*Math.sin(phase),s=Math.sin(angle),c=Math.cos(angle),pitch=.72+lean+.025*Math.cos(phase)
+ const cy=258+Math.sin(phase*1.5)*5
+ function plane(x,y,z){ctx.setTransform(2*c,2*s*pitch,-2*s,2*c*pitch,600+2*(x*c-y*s),2*(cy+(x*s+y*c)*pitch-z))}
+ function shade(x,y,z,w,blur,opacity){
+  plane(x,y,z);ctx.shadowColor='rgba(20,17,10,'+opacity+')';ctx.shadowBlur=blur*2;ctx.shadowOffsetY=12
+  ctx.fillStyle='rgba(15,12,6,'+opacity+')';ctx.fill(square(w,42));ctx.shadowBlur=ctx.shadowOffsetY=0
+ }
+ shade(13,8,-38,312,33,.3);shade(6,4,-32,330,15,.3)
+ function block(x,y,z,w,r,height,taper,p){
+  plane(x,y,z)
+  const side=gradient(-w*.5,w*.5,w*.65,-w*.45,p.slice(0,5))
+  ctx.fillStyle=side
+  for(let k=0;k<height;k++){
+   plane(x,y,z+k)
+   const d=taper*k/height+3*Math.pow(1-k/height,12)+5*Math.pow(k/height,12)
+   ctx.fill(square(w-2*d,r))
+  }
+  plane(x,y,z+height)
+  const size=w-taper*2-10,path=square(size,r-2)
+  ctx.fillStyle=gradient(-size/2,-size/2,size/2,size/2,p.slice(5,7));ctx.fill(path)
+  ctx.strokeStyle=gradient(0,-size/2,0,size/2,['#ffffff99','#ffffff38','#0002']);ctx.lineWidth=1.6;ctx.stroke(path)
+  return path
+ }
+ block(0,0,-29,366,41,25,0,colors[3])
+ block(0,0,-5,367,41,10,0,colors[1])
+ plane(0,0,6);ctx.fillStyle='#101010';ctx.fill(square(338,30))
+ for(const i of [0,1,2,3]){
+  const x=i%2?83:-83,y=i<2?-83:83,p=colors[i]
+  const z=lift[i]+(i===0?10+5*Math.sin(phase*2):0)
+  shade(x,y,8,148,9,.55)
+  const path=block(x,y,7,160,21,Math.round(48+z),11,p)
+  hit[i]=new Path2D();hit[i].addPath(path,ctx.getTransform())
+  ctx.strokeStyle=selected===i?'#ff6b2d':'#ffffff20';ctx.lineWidth=2;ctx.stroke(square(119,17))
+  symbol(i,p[7])
+ }
+ ctx.resetTransform()
+}
+let dirty=true
+function frame(t){
+ requestAnimationFrame(frame)
+ if(!awake||t-last<32)return
+ const dt=Math.min(.06,(t-last)/1000);last=t
+ if(!paused)phase+=dt*.7
+ turn+=((paused?0:target)-turn)*.12;lean+=((paused?0:tilt)-lean)*.12
+ let change=Math.abs(turn)+Math.abs(lean)>.001
+ lift.forEach((v,i)=>{const goal=down===i?-16:hover===i&&!paused?12:0;lift[i]+=(goal-v)*.24;if(Math.abs(goal-v)>.05)change=true})
+ if(!paused||dirty||change||down!==-1)draw()
+ dirty=change
+}
+draw();requestAnimationFrame(frame)
+</script>
+</body>
+</html>
